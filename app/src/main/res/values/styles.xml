@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base Theme for Date Picker Dialogs -->
+    <style name="CustomDatePickerTheme" parent="Theme.MaterialComponents.DayNight.Dialog">
+        <item name="android:background">@color/very_soft_blue</item>
+        <item name="colorPrimary">@color/blue</item>
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="android:textColorSecondary">@color/black_60</item>
+        <item name="android:calendarViewShown">false</item>
+        <item name="android:datePickerMode">spinner</item>
+        <item name="android:colorAccent">@color/blue_600</item>
+        <item name="android:textColorHighlight">@color/blue_600</item>
+    </style>
+
+    <!-- No Padding TextInput Layout Style -->
+    <style name="NoPaddingTextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:paddingTop">0dp</item>
+        <item name="android:paddingBottom">0dp</item>
+        <item name="boxStrokeWidth">0dp</item>
+        <item name="boxStrokeWidthFocused">0dp</item>
+        <item name="hintEnabled">false</item>
+        <item name="android:layout_margin">0dp</item>
+        <item name="android:layout_marginTop">0dp</item>
+        <item name="android:layout_marginBottom">0dp</item>
+    </style>
+
+    <!-- Style for calendar numbers -->
+    <style name="CalendarDateTextAppearance" parent="TextAppearance.AppCompat.Body1">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Style for CalendarView widget -->
+    <style name="CustomCalendarViewStyle">
+        <item name="android:weekDayTextAppearance">@style/CalendarWeekDayText</item>
+        <item name="android:dateTextAppearance">@style/CalendarDateTextAppearance</item>
+        <item name="android:calendarViewShown">true</item>
+    </style>
+
+    <!-- Weekday names (Mon, Tue, etc.) -->
+    <style name="CalendarWeekDayText" parent="TextAppearance.AppCompat.Caption">
+        <item name="android:textColor">@color/black_60</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="CustomPopupMenu" parent="ThemeOverlay.AppCompat.Light">
+        <item name="android:popupBackground">@color/white</item>
+    </style>
+
+    <style name="SearchViewStyle" parent="Widget.AppCompat.SearchView">
+        <item name="android:imeOptions">actionSearch|flagNoFullscreen</item>
+        <item name="android:inputType">textNoSuggestions</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:singleLine">true</item>
+    </style>
+
+    <style name="WeekdayText">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:textColor">@color/black_60</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- AlertDialog with rounded corners -->
+    <style name="CustomAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="shapeAppearance">@style/ShapeAppearance.Journal.Rounded</item>
+        <item name="backgroundColor">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="android:windowBackground">@color/white</item>
+        <item name="colorPrimary">@color/blue_600</item>
+        <item name="colorPrimaryVariant">@color/soft_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="materialButtonStyle">@style/CustomAlertDialogButton</item>
+    </style>
+
+
+    <style name="CustomAlertDialogButton" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/blue_600</item>
+    </style>
+
+    <style name="ShapeAppearance.Journal.Rounded" parent="ShapeAppearance.Material3.Corner.Full">
+        <item name="cornerSize">24dp</item>
+    </style>
+
+</resources>
